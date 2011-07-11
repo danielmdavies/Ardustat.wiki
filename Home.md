@@ -1,1 +1,1 @@
-Welcome to the Ardustat wiki!
+I made a wiki for _you_
