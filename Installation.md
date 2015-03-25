@@ -15,7 +15,14 @@ This has only been tested on OSx and Linux Operating Systems:
 - Login to hamachi with:`sudo hamachi login`
 - Create hamachi network to join: `sudo hamachi create network_name password`
 - Join network with: `sudo hamachi join network_name password`
-- Get the hamachi addresses of all computers in your networks with `sudo hamachi list`
+- Get the hamachi addresses of all computers in your networks with `sudo hamachi list`W
+
+###If we gave you a RPi and you don't know how to play with it:
+- The RPi will have hamachi on it, and will connected to a network that we have told you about.
+- Download hamachi for your computer so that you can join the same network. (see above)
+- Open a terminal on your computer
+- SSH ([secure shell](http://en.wikipedia.org/wiki/Secure_Shell)) into the RPi by typing `ssh pi@hamachi_address`
+- Play in the terminal like it is your own computer 
 
 Once your computers are connected. Start the software - you should be able to view and control the Ardustat from anywhere at http://hamachi_address:3001/
 
