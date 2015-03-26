@@ -49,5 +49,22 @@ Now you can set up the actual steps of the cycles:
     - Time Cutoff: Amount of time (in S) to rest for
     - Others - should be blanked out
 
+###Getting The Data
+All of the raw data is saved in the Data folder under the filename you specified. To gather useful information from this you need to parse the data with the resistance table for the Ardustat that you used. This is why each file you save also creates a _clean.csv . The _clean.csv saves the data in 4 lists in the following order:
+- time
+- voltage
+- current
+- cycle
 
+To access it easily in Python I use the following code:
+
+    import numpy as np
+    data = open(file_name).read().split('\n')
+    data = np.array(data)
+    time_list = data[0][1:-1].split(',')
+    voltage_list = data[1][1:-1].split(',')
+    current_list = data[2][1:-1].split(',')
+    cycle_list = data[3][1:-1].split(',')
+
+The Analysis tab lets you view the data and (will soon) let you download the csv to wherever you want it to.
 
